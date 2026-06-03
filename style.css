@@ -167,3 +167,48 @@ body {
 .delete-btn:hover {
     transform: scale(1.08);
 }
+
+/* Kazadi Addition (Colour Tags Feature Styles) */
+#tag-input {
+    padding: 14px;
+    border: none;
+    border-radius: 14px;
+    background: rgba(255,255,255,0.2);
+    color: white;
+    transition: 0.3s;
+}
+
+#tag-input:hover {
+    background: rgba(255,255,255,0.3);
+    transform: scale(1.05);
+}
+
+option {
+    color: black;
+}
+
+.task-content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.task-tag {
+    width: fit-content;
+    padding: 4px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+}
+
+.tag-personal {
+    background: #1e90ff;
+}
+
+.tag-school {
+    background: #ffa502;
+}
+
+.tag-work {
+    background: #ff4757;
+}
+/* End of Colour Tags Feature */
