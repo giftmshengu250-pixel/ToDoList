@@ -3,6 +3,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const taskInput = document.getElementById("task-input");
     const addTaskBtn = document.getElementById("add-btn");
     const taskList = document.getElementById("task-list");
+    const tagInput = document.getElementById("tag-input"); // Kazadi Addition (Tag Selection)
 
     // Load tasks from localStorage
     let tasks = JSON.parse(localStorage.getItem("tasks")) || [];
@@ -41,7 +42,12 @@ document.addEventListener("DOMContentLoaded", () => {
             }
 
             li.innerHTML = `
-                <span>${task.text}</span>
+                <div class="task-content">
+                    <span>${task.text}</span>                    
+                    <div class="task-tag tag-${task.tag}">
+                        ${task.tag}
+                    </div> 
+                </div>
 
                 <div class="task-buttons">
 
@@ -54,7 +60,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     </button>
 
                 </div>
-            `;
+            `; // Kazadi Addition (HTML Colour Tags Feature) - Added tag display in task item & added div with class text contentfor tag styling
 
 
 
@@ -105,6 +111,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         const newTask = {
             text: taskText,
+            tag: tagInput.value, // Kazadi Addition (Tag Selection)
             completed: false
         };
 
